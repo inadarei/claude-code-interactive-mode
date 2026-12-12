@@ -40,11 +40,12 @@ hc run --bg --name <short-name> --cwd <repo> <your-cli> "<exact task and files; 
 ### Live Documentation
 
 - Maintain latest documentation (requirements.md, architecture.md, usage.md, etc.) in docs/ and keep 
-- it up to date. Each document follows discussions between agent (or sub-agent) and human operator
-- and clearly documents every decision (ADR in architecture, decisions in PRD etc.). DO NOT make
-- any changes in the code without first updating relevant documentation. Use this documentation as
-- your live memory that survives compactions and is kept clean without any intermediary work
-- use ASD-STE100 standard for writing all documentation 
+  it up to date. 
+- Each document follows discussions between agent (or sub-agent) and human operator
+  and clearly documents every decision (ADR in architecture, decisions in PRD etc.). 
+- DO NOT make any changes in the code without first updating relevant documentation. 
+- Use this documentation as your live memory that survives compactions and is kept clean without any intermediary work
+- Use ASD-STE100 standard for writing all documentation 
 
 ### What counts as "touching code":
 - Writing new files (`write_file`, `Write`, `create`)
