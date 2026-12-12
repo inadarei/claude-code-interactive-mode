@@ -58,7 +58,7 @@ All of the above require my explicit prior approval per the workflow above.
 ### Reminder:
 Even if I say "fix this," "change that," "add X," or "just do Y" — these are conversation starters, NOT authorization to make changes. Always go through the full workflow above first.
 
-# Makefile 
+### Makefile 
 For every coding project create a sensible Makefile that can do everything a developer needs in this project, with help target being default (getting help messages from comments of other targets)
 
 ## CLI Tool Preferences
