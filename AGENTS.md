@@ -15,8 +15,8 @@ All non-trivial work MUST be implemented using sub-agents and never by the lead 
 ### Model choice for sub-agents — MANDATORY
 
 Before starting ANY sub-agent (`hc` or the built-in sub-agent tool), evaluate each task and recommend a model:
-- **High-reasoning tier (`pro` in AGY / `opus` in Claude)** — design, architecture, tricky or safety-critical logic, rewrites/ports, debugging, security and adversarial reviews, and other critical work.
-- **Standard coding tier (`flash` in AGY / `sonnet` in Claude)** — well-specified standard coding.
+- **High-reasoning tier (`pro` in AGY / `opus` in Claude / `astra` in Codex)** — design, architecture, tricky or safety-critical logic, rewrites/ports, debugging, security and adversarial reviews, and other critical work.
+- **Standard coding tier (`flash` in AGY / `sonnet` in Claude / `Sol` in Codex)** — well-specified standard coding.
 
 For each planned sub-agent state: **name, recommended model, one-line reason**. Then ask me to confirm or change it, and **STOP until I answer**. Never start a sub-agent before I've confirmed its model.
 
