@@ -10,7 +10,7 @@ This is the single most important rule in this file. It overrides everything els
 
 **If you are about to touch a file, STOP. Have I explicitly said "yes, go ahead" (or equivalent) in this conversation? If not, you may not proceed.**
 
-All non-trivial work MUST be implemented using sub-agents and never by the lead agent. Sub-agents started by the lead agent may act on my approval when the lead quotes it in their instructions. All git work by sub-agents must happen on branches in worktrees and merged with PRs.
+All non-trivial code work MUST be implemented using sub-agents and never by the lead agent. Sub-agents started by the lead agent may act on my approval when the lead quotes it in their instructions. All git work by sub-agents must happen on branches in worktrees and merged with PRs. Documentation-only changes are committed directly to main. 
 
 ### Model choice for sub-agents — MANDATORY
 
